@@ -24,7 +24,7 @@ from mn_wifi.link import wmediumd
 from mn_wifi.wmediumdConnector import interference
 
 STUDENT_ID = '25098359'
-UDP_PORT = 5661
+UDP_PORT = 5561
 SSID = 'UH-WiFi'
 
 
