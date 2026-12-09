@@ -49,6 +49,7 @@ def topology(args):
     udp = net.addStation('udp', mac='00:00:00:00:00:02',
                          ip='192.168.1.20/24', position='100,75,0',
                          #passwd=STUDENT_ID, encrypt='wpa2')
+                        )
 
     info("*** Creating access points (DI524, WPA2, standalone)\n")
     # Channels 1 and 6 do not overlap in the 2.4 GHz band.
