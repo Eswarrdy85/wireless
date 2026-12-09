@@ -42,25 +42,27 @@ def topology(args):
     # NOTE: 's_inverval' is the spelling Mininet-WiFi itself uses.
     sta1 = net.addStation('sta1', mac='00:00:00:00:00:01',
                           ip='192.168.1.10/24', position='45,45,0',
-                          passwd=STUDENT_ID, encrypt='wpa2',
+                          #passwd=STUDENT_ID, encrypt='wpa2',
                           min_v=1, max_v=5,
                           bgscan_threshold=-60, s_inverval=5,
                           l_interval=10, bgscan_module='simple')
     udp = net.addStation('udp', mac='00:00:00:00:00:02',
                          ip='192.168.1.20/24', position='100,75,0',
-                         passwd=STUDENT_ID, encrypt='wpa2')
+                         #passwd=STUDENT_ID, encrypt='wpa2')
 
     info("*** Creating access points (DI524, WPA2, standalone)\n")
     # Channels 1 and 6 do not overlap in the 2.4 GHz band.
     ap1 = net.addAccessPoint('ap1', mac='00:00:00:00:01:01',
                              ssid='UH-WiFi', mode='g', channel='1',
-                             model='DI524', encrypt='wpa2',
-                             passwd=STUDENT_ID, failMode='standalone',
+                             model='DI524', #encrypt='wpa2',
+                             #passwd=STUDENT_ID, 
+                             failMode='standalone',
                              position='40,60,0')
     ap2 = net.addAccessPoint('ap2', mac='00:00:00:00:02:02',
                              ssid='UH-WiFi', mode='g', channel='6',
-                             model='DI524', encrypt='wpa2',
-                             passwd=STUDENT_ID, failMode='standalone',
+                             model='DI524', #encrypt='wpa2',
+                             #passwd=STUDENT_ID, 
+                             failMode='standalone',
                              position='100,60,0')
     c0 = net.addController('c0')
 
