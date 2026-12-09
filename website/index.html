@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="7COM2008 cloud networking demo site - student 25098359">
+  <title>7COM2008 Cloud Demo - Student 25098359</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+    header { background: #1f3b5a; color: #fff; padding: 24px 16px; text-align: center; }
+    main { max-width: 820px; margin: 24px auto; background: #fff; padding: 24px 32px; border-radius: 6px; }
+    h2 { color: #1f3b5a; border-bottom: 2px solid #e1e6eb; padding-bottom: 4px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccd3da; padding: 6px 10px; text-align: left; }
+    th { background: #e9eef3; }
+    footer { text-align: center; font-size: 0.9em; color: #666; padding: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cloud Networking Demo</h1>
+    <p>7COM2008 Wireless, Mobile and Cloud Networking - Student ID 25098359</p>
+  </header>
+
+  <main>
+    <h2>About this site</h2>
+    <p>This is a static web site hosted on <strong>render.com</strong>. It is deployed
+       straight from a GitHub repository, so every push to the main branch publishes
+       a new version automatically.</p>
+    <p>In Task 3 a Mininet host (H1) reaches this page over the Internet through
+       three emulated switches and a NAT gateway, and views it in a text browser
+       (lynx) inside its xterm.</p>
+
+    <h2>Emulated topology</h2>
+    <pre>
+  H1 --+
+       +-- s1 ---- s2 ---- s3 ---- NAT ---- Internet ---- render.com
+  H2 --+
+    </pre>
+
+    <h2>Addressing</h2>
+    <table>
+      <tr><th>Node</th><th>IP address</th><th>Role</th></tr>
+      <tr><td>H1</td><td>10.0.0.1/8</td><td>Client that opens this page</td></tr>
+      <tr><td>H2</td><td>10.0.0.2/8</td><td>Second host</td></tr>
+      <tr><td>nat0</td><td>10.0.0.254/8</td><td>Default gateway and NAT to the Internet</td></tr>
+    </table>
+
+    <h2>How the page is served</h2>
+    <ol>
+      <li>The HTML file is stored in a public GitHub repository.</li>
+      <li>render.com pulls the repository and publishes it as a Static Site on its CDN.</li>
+      <li>The site gets a public HTTPS address ending in <code>.onrender.com</code>.</li>
+    </ol>
+  </main>
+
+  <footer>
+    Student 25098359 - University of Hertfordshire - 2026/27
+  </footer>
+</body>
+</html>

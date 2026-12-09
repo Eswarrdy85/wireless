@@ -1,0 +1,21 @@
+{
+  "devices": {
+    "of:0000000000000003": { "basic": { "name": "s3 Lecture Room C", "locType": "grid", "gridX": 150, "gridY": 100 } },
+    "of:0000000000000004": { "basic": { "name": "s4 Lecture Room D", "locType": "grid", "gridX": 350, "gridY": 100 } },
+    "of:0000000000000002": { "basic": { "name": "s2 Lecture Room B", "locType": "grid", "gridX": 150, "gridY": 250 } },
+    "of:0000000000000001": { "basic": { "name": "s1 Lecture Room A", "locType": "grid", "gridX": 350, "gridY": 250 } },
+    "of:0000000000000007": { "basic": { "name": "s7 Server Room",    "locType": "grid", "gridX": 700, "gridY": 150 } },
+    "of:0000000000000005": { "basic": { "name": "s5 Lecture Room E", "locType": "grid", "gridX": 600, "gridY": 500 } },
+    "of:0000000000000006": { "basic": { "name": "s6 Lecture Room F", "locType": "grid", "gridX": 800, "gridY": 500 } }
+  },
+  "hosts": {
+    "00:00:00:00:00:03/None": { "basic": { "name": "H3", "locType": "grid", "gridX": 150, "gridY": 30 } },
+    "00:00:00:00:00:04/None": { "basic": { "name": "H4", "locType": "grid", "gridX": 350, "gridY": 30 } },
+    "00:00:00:00:00:02/None": { "basic": { "name": "H2", "locType": "grid", "gridX": 50,  "gridY": 250 } },
+    "00:00:00:00:00:01/None": { "basic": { "name": "H1", "locType": "grid", "gridX": 350, "gridY": 330 } },
+    "00:00:00:00:00:11/None": { "basic": { "name": "Server1", "locType": "grid", "gridX": 650, "gridY": 50 } },
+    "00:00:00:00:00:12/None": { "basic": { "name": "Server2", "locType": "grid", "gridX": 750, "gridY": 50 } },
+    "00:00:00:00:00:05/None": { "basic": { "name": "H5", "locType": "grid", "gridX": 600, "gridY": 600 } },
+    "00:00:00:00:00:06/None": { "basic": { "name": "H6", "locType": "grid", "gridX": 800, "gridY": 600 } }
+  }
+}
